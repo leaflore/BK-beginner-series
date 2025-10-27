@@ -1,5 +1,7 @@
 # Machine Learning and AI with .NET for Beginners
 
+Testing out git uploads
+
 Calling all .NET developers! Dive headfirst into the future with our .NET Machine Learning and AI for Beginners Series. Discover the seamless integration of Artificial Intelligence (AI) and Machine Learning (ML) into your .NET applications, unlocking a world of possibilities. From grasping foundational concepts to hands-on sessions with ChatGPT, Azure AI Services, and ML.NET, you'll acquire the skills to craft intelligent, responsive applications. Join us on this journey and revolutionize your .NET applications using the limitless potential of AI and ML!
 
 
